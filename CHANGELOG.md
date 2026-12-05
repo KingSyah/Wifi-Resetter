@@ -2,6 +2,11 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/) dan [SemVer](https://semver.org/).
 
+## [1.1.1] - 2026-12-05
+
+### Diperbaiki
+- Error "Method not found: String.Split(Char, StringSplitOptions)" yang muncul saat ada langkah bermasalah (misalnya Reset TCP/IP), sehingga aplikasi macet berputar. Penyebabnya build yang tidak kompatibel dengan .NET Framework 4.8.
+
 ## [1.1.0] - 2026-12-05
 
 ### Ditambahkan
