@@ -1,7 +1,5 @@
 # Changelog
 
-Format mengikuti [Keep a Changelog](https://keepachangelog.com/) dan [SemVer](https://semver.org/).
-
 ## [1.1.1] - 2026-12-05
 
 ### Diperbaiki
