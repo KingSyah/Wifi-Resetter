@@ -4,7 +4,7 @@ Aplikasi Windows native (C#) untuk mereset jaringan dengan satu klik. Portable, 
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6)
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4)
-![Version](https://img.shields.io/badge/version-1.1.0-brightgreen)
+![Version](https://img.shields.io/badge/version-1.1.1-brightgreen)
 
 ![](https://raw.githubusercontent.com/KingSyah/Wifi-Resetter/refs/heads/main/Screenshot.png)
 
