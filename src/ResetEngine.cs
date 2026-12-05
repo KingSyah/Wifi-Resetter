@@ -139,7 +139,7 @@ namespace KingSyah.WifiReset
         private static string Excerpt(string output, bool fromEnd)
         {
             var lines = new List<string>();
-            foreach (string l in (output ?? "").Split('\n'))
+            foreach (string l in (output ?? "").Split(new char[] { '\n' }))
             {
                 string t = l.Trim();
                 if (t.Length == 0) continue;

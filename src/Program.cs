@@ -7,15 +7,15 @@ using System.Windows.Forms;
 [assembly: AssemblyCompany("KingSyah")]
 [assembly: AssemblyProduct("WiFi Reset")]
 [assembly: AssemblyCopyright("Copyright (c) KingSyah")]
-[assembly: AssemblyVersion("1.1.0.0")]
-[assembly: AssemblyFileVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
+[assembly: AssemblyFileVersion("1.1.1.0")]
 
 namespace KingSyah.WifiReset
 {
     internal static class AppInfo
     {
         public const string Name = "WiFi Reset";
-        public const string Version = "1.1.0";
+        public const string Version = "1.1.1";
     }
 
     internal static class Program
